@@ -87,12 +87,6 @@ main{
     margin:40px auto;
 }
 
-.voltar{
-    font-size:35px;
-    color:#d63b4a;
-    text-decoration:none;
-}
-
 h2{
     width:400px;
     margin:20px auto 50px;
@@ -103,8 +97,6 @@ h2{
     border:3px solid #173d7a;
     border-radius:30px;
 }
-
-/* ---------- BOTÕES ---------- */
 
 .botoes{
     display:flex;
